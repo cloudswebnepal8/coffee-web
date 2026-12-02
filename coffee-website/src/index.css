@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #fff9f1;
+  color: #3b2418;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
